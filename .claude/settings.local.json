@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Read(//Users/subhamgoenka/.ssh/**)",
+      "Bash(ssh -T git@github.com)"
+    ]
+  }
+}
